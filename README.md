@@ -1,4 +1,4 @@
-# 🛠️ ShramSetu – Daily wage work, without the middleman
+# ShramSetu – Daily wage work, without the middleman
 
 ShramSetu ("bridge of labour") is a MERN web app that connects daily wage workers (masons, plumbers,
 electricians, painters…) directly with the people who need them, and tracks every job through to
@@ -110,6 +110,16 @@ shramsetu/
 `errorHandler` turns validation errors, bad ObjectIds, duplicate keys and malformed JSON into a
 consistent `{ success: false, message, details? }` response. The React client's Axios interceptor
 maps `details` onto form fields, so users see the error next to the input that caused it.
+
+## Using Code0 in Development
+
+| # | Type | Prompt to Code0 |
+|---|------|-----------------|
+| 1 | Understanding code | Explain how JWT auth works in server/src/middleware |
+| 2 | Debugging | Why does NODE_ENV=test fail on Windows and how do I fix it? |
+| 3 | Testing | Write a test for the job application API that rejects duplicate applications |
+| 4 | Feature | Add validation so wage amount can't be negative |
+| 5 | Code review | Review the jobs controller for bugs or security issues |
 
 ## API reference
 
